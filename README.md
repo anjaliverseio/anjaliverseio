@@ -16,8 +16,10 @@
 
 ### 📫 Connect With Me
 
+
 - 📧 Email: **[officialanjali2509@gmail.com](mailto:officialanjali2509@gmail.com)**
-- 💼 LinkedIn: **[Connect with me on LinkedIn](YOUR_LINKEDIN_URL)**
+- 💼 LinkedIn: **[Connect with me on LinkedIn](https://www.linkedin.com/in/anjalikumari025/)**
+
 
 ---
 ⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories.*
